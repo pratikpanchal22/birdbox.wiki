@@ -64,7 +64,15 @@ Finish and reboot.
 1. Install MySQL / MariaDB: `sudo apt-get install mariadb-server`
 2. Check version: `mysql --version`  
     `mysql  Ver 15.1 Distrib 10.3.22-MariaDB, for debian-linux-gnueabihf (armv8l) using readline 5.2`
-3. Setup user
+3. Change root password:
+   1. `sudo mysql -u root`
+   2. `use MySQL;`
+   3. `update user set password=PASSWORD("password") where User='root';`
+   4.  `flush `privileges;`
+4. Add new application user:
+   1. `create user 'user'@'localhost' identified by 'password';`
+   2. `grant all privileges on * . * to 'user'@'localhost';` (Modify to grant appropriate privileges)
+   3. `flush `privileges;`
 
 ### Application setup
 1. Clone git repository in home directory
