@@ -28,6 +28,33 @@ Welcome to the birdbox wiki!
 2. Set Network Options > Hostname (N1)
 3. Set Network Options > Wi-fi (N2)
 4. Enable Network Options > Network interface names (N3)
+
 5. Set Localisation Options > Change Timezome (I2)
+
 6. Disable Interfacing Options > Camera (P1) 
 7. Enable Interfacing Options > SSH (P2) 
+8. Disable Interfacing Options > VNC (P3)
+9. Enable Interfacing Options > SPI (P4)
+10. Enable Interfacing Options > I2C (P5)
+11. Interfacing Options > Serial (P6): Disable serial login shell and Enable serial interface hardware
+12. Enable Interfacing Options > 1-Wire (P7)
+13. Disable Interfacing Options > Remote GPIO (P8)
+
+14. Advanced Options > Expand filesystem (A1)
+15. Set audio output to 3.5mm:  Advanced Options > Force 3.5mm headphone jack
+
+Finish and reboot. 
+
+### Environment setup
+1. `sudo apt-get update`
+2. `sudo apt-get upgrade`
+3. Vim: `sudo apt-get install vim`
+4. Mpg321: `sudo apt-get install mpg321`
+5. Verify that python 3.7 is installed: `ls /usr/bin/python*'
+6. Verify that default python points to python 3.7: `python --version`
+7. If python 3.7 is not default, set it to default by assigning it the highest priority (largest integer):  
+   `sudo update-alternatives --install /usr/bin/python python /usr/bin/python2 1`  
+   `sudo update-alternatives --install /usr/bin/python python /usr/bin/python3.7 2`
+8. Reverify: Step 6
+
+### Application setup
