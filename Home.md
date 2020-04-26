@@ -50,7 +50,7 @@ Finish and reboot.
 2. `sudo apt-get upgrade`
 3. Vim: `sudo apt-get install vim`
 4. Mpg321: `sudo apt-get install mpg321`
-5. Verify that python 3.7 is installed: `ls /usr/bin/python*'
+5. Verify that python 3.7 is installed: `ls /usr/bin/python*`
 6. Verify that default python points to python 3.7: `python --version`
 7. If python 3.7 is not default, set it to default by assigning it the highest priority (largest integer):  
    `sudo update-alternatives --install /usr/bin/python python /usr/bin/python2 1`  
