@@ -56,5 +56,11 @@ Finish and reboot.
    `sudo update-alternatives --install /usr/bin/python python /usr/bin/python2 1`  
    `sudo update-alternatives --install /usr/bin/python python /usr/bin/python3.7 2`
 8. Reverify: Step 6
+9. Install pip3: `sudo apt-get install python3-pip`
+10. Verify pip version is 18.1 or greater: `pip --version`
+11. Install MySQL / MariaDB: `sudo apt-get install mariadb-server`
 
 ### Application setup
+1. Clone git repository in home directory
+2. `cd BirdSongBox`
+3. Install all dependencies: `pip3 install -r requirements.txt`
