@@ -58,9 +58,13 @@ Finish and reboot.
 8. Reverify: Step 6
 9. Install pip3: `sudo apt-get install python3-pip`
 10. Verify pip version is 18.1 or greater: `pip --version`
-11. Install MySQL / MariaDB: `sudo apt-get install mariadb-server`
-12. Check version: `mysql --version`  
+
+### Database installation and setup
+
+1. Install MySQL / MariaDB: `sudo apt-get install mariadb-server`
+2. Check version: `mysql --version`  
     `mysql  Ver 15.1 Distrib 10.3.22-MariaDB, for debian-linux-gnueabihf (armv8l) using readline 5.2`
+3. Setup user
 
 ### Application setup
 1. Clone git repository in home directory
