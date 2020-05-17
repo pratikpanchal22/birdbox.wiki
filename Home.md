@@ -78,3 +78,24 @@ Finish and reboot.
 1. Clone git repository in home directory
 2. `cd BirdSongBox`
 3. Install all dependencies: `pip3 install -r requirements.txt`
+  
+**Database setup**  
+`mv BirdBox - birdbox_table.csv birdbox/application/setup/.`  
+`cd birdbox/.`
+`python3 -m application.setup.importCsv`  
+`python3 -m application.setup.initializeSettingsTable`
+
+**Clean up birdBoxTable:**  
+Log in to MySql from commandline: `mysql -u user -p`  
+`SET SQL_SAFE_UPDATES = 0;`  
+`UPDATE birdboxTable SET name = REPLACE(name, '\r', '') WHERE name LIKE '%\r';`  
+`SET SQL_SAFE_UPDATES = 1;`  
+  
+### Manual Run:  
+1. Hardware controller:  
+`cd birdbox/.`  
+`python3 hardwareController.py`  
+  
+2. Web App:  
+`cd birdbox/application/.`  
+`sudo python3 app.py`  
