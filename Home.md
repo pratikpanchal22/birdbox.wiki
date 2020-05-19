@@ -76,8 +76,10 @@ Finish and reboot.
    3. `flush `privileges;`
 
 ### Application setup
-1. Clone git repository in home directory
-2. `cd BirdSongBox`
+1. Clone git repository in home directory:  
+`cd`
+`git clone https://github.com/pratikpanchal22/birdbox.git`
+2. `cd birdbox`
 3. Install all dependencies: `pip3 install -r requirements.txt`
   
 **Database setup**  
