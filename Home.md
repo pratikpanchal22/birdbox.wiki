@@ -58,6 +58,7 @@ Finish and reboot.
 8. Reverify: Step 6
 9. Install pip3: `sudo apt-get install python3-pip`
 10. Verify pip version is 18.1 or greater: `pip --version`
+11. Install git: `sudo apt-get install git`
 
 ### Database installation and setup
 
