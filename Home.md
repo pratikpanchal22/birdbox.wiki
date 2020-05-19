@@ -66,7 +66,7 @@ Finish and reboot.
     `mysql  Ver 15.1 Distrib 10.3.22-MariaDB, for debian-linux-gnueabihf (armv8l) using readline 5.2`
 3. Change root password:
    1. `sudo mysql -u root`
-   2. `use MySQL;`
+   2. `use mysql;`
    3. `update user set password=PASSWORD("password") where User='root';`
    4.  `flush `privileges;`
 4. Add new application user:
