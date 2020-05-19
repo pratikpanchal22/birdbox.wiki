@@ -90,6 +90,7 @@ Finish and reboot.
 
 **Clean up birdBoxTable:**  
 Log in to MySql from commandline: `mysql -u user -p`  
+`use birdbox;`  
 `SET SQL_SAFE_UPDATES = 0;`  
 `UPDATE birdboxTable SET name = REPLACE(name, '\r', '') WHERE name LIKE '%\r';`  
 `SET SQL_SAFE_UPDATES = 1;`  
